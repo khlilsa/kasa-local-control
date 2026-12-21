@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./switch status:*)",
+      "Bash(./switch --json status:*)",
+      "Bash(./switch list:*)"
+    ]
+  }
+}

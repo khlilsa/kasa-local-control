@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Runs switch.py with the project's virtualenv. Setup: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec "$DIR/.venv/bin/python" "$DIR/switch.py" "$@"
